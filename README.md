@@ -24,6 +24,15 @@
 
 <p align="center"><img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&amp;logo=duckdb&amp;logoColor=black" alt="DuckDB"> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&amp;logo=anthropic&amp;logoColor=white" alt="Claude API"> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&amp;logo=powerbi&amp;logoColor=black" alt="Power BI"> <img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&amp;logo=looker&amp;logoColor=white" alt="Looker"></p>
 
+## 🚀 Projetos em destaque
+
+| Projeto | O que tem dentro |
+|---|---|
+| [experimento-ab-marketing](https://github.com/Malik02/experimento-ab-marketing) | Experimento A/B com 64 mil clientes: SRM, poder estatístico, CUPED, efeito heterogêneo e uplift com Qini |
+| [monitoramento-drift-modelo](https://github.com/Malik02/monitoramento-drift-modelo) | Monitoramento de modelo de crédito em produção: PSI, KS, AUC, FastAPI, Prometheus, Grafana e alertas |
+| [pipeline-dados-aviacao](https://github.com/Malik02/pipeline-dados-aviacao) | Pipeline ANAC com Airflow, dbt e DuckDB em camadas bronze/silver/gold, 92 testes de dados |
+| [classificador-reviews-llm](https://github.com/Malik02/classificador-reviews-llm) | Comparação TF-IDF, BERTimbau e LLM em PT-BR, com custo e latência medidos |
+
 ## 📊 GitHub Analytics
 
 <p align="center"><a href="https://github.com/Malik02"><img src="https://streak-stats.demolab.com?user=Malik02&amp;theme=github-dark-blue&amp;hide_border=true&amp;locale=pt_BR&amp;card_width=600" alt="GitHub Streak"></a></p>
